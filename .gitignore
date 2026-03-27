@@ -22,3 +22,5 @@
 /composer.phar
 
 !buildTools
+
+!.woodpecker
